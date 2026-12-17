@@ -1,4 +1,4 @@
-# cn-deck-pipeline — 给 AI 丢大纲/讲稿，直接批量生成整套中文 PPT
+# 中文 PPT 一键生成（`cn-deck-pipeline`）
 
 这是一个教 AI **从零直接生成整套 `.pptx` 文件**的 Skill。
 
